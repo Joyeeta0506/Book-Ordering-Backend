@@ -2,7 +2,7 @@ const mongoose = require('mongoose');
 const bcrypt = require('bcryptjs');
 const User = require('../models/User'); 
 
-const DB_URI = "mongodb+srv://joyeetakarmakar0506_db_user:Joyeeta890@cluster0.fmxfmu8.mongodb.net/BookStore?retryWrites=true&w=majority&appName=Cluster0";
+const DB_URI = "mongodb+srv://shikhajatav23_db_user:gEYy16iVFRbnjNlm@cluster0.xapnyhy.mongodb.net/BookStore";
 
 const connectDB = async () => {
     try {
