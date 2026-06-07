@@ -6,7 +6,7 @@ exports.protect = async (req, res, next) => {
     if (token && token.startsWith('Bearer')) {
         try {
             token = token.split(' ')[1];
-            const decoded = jwt.verify(token, 'A3fl98uisldsdjsiuiwey93287yi323483942834uiou');
+            const decoded = jwt.verify(token, process.env.JWT_SECRET);
             req.user = await User.findById(decoded.id).select('-password');
             next();
         } catch (error) {
