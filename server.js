@@ -1,7 +1,7 @@
 const express = require('express');
 const cors = require('cors');
 const connectDB = require('./config/db');
-
+const path = require('path'); // Yeh line zaroor add karein
 connectDB();
 
 const app = express();
