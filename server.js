@@ -1,7 +1,9 @@
+require("dotenv").config();
 const express = require('express');
 const cors = require('cors');
 const connectDB = require('./config/db');
-const path = require('path'); // Yeh line zaroor add karein
+const path = require('path'); 
+
 connectDB();
 
 const app = express();
